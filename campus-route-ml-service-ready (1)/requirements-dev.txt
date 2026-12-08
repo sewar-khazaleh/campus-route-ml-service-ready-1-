@@ -1,6 +1,6 @@
 # training + testing (NOT installed in the Docker image)
 -r requirements.txt
-pandas==3.0.5
+pandas==2.2.3
 pytest==9.1.1
 httpx==0.28.1
 ruff==0.16.9
