@@ -1,0 +1,10 @@
+services:
+  campus-route:
+    build: .
+    image: campus-route:local
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_PATH: /app/models/model.joblib
+      CONFIDENCE_THRESHOLD: "0.35"
+    restart: unless-stopped

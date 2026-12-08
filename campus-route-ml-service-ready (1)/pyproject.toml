@@ -1,0 +1,16 @@
+[project]
+name = "campus-route"
+version = "1.0.0"
+description = "Routes student messages to the right university department"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
