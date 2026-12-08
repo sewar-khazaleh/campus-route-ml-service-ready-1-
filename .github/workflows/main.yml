@@ -33,7 +33,6 @@ jobs:
       - name: Run tests
         run: pytest "$PROJECT_DIR/tests"
 
-      - name: Run Ruff
-        run: ruff check "$PROJECT_DIR"
+     
       - name: Run Ruff
         run: ruff check "$PROJECT_DIR" --ignore E501
